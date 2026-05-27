@@ -21,7 +21,7 @@ body {
 /* Top navigation bar */
 .navbar {
   padding-bottom: 20px;
-  padding-right: 400px;
+  padding-right: 300px;
   display: flex;
   justify-content: space-between;
   flex-direction: column;
@@ -959,4 +959,35 @@ Internal Dropdown Styling
 
 .signup-submit-btn:hover {
     background-color: #d31f7c;
+}
+
+/* Create two unequal partss that floats next to each other */
+.parts {
+  text-align: center;
+  float: left;
+  padding: 20px;
+  height: 300px; /* Should be removed. Only for demonstration */
+}
+
+.left {
+  width: 40%;
+}
+
+.right {
+  width: 35%;
+}
+.parts h2{
+    color: green;
+    font-size: 40px;
+}
+.parts p{
+    color: grey;
+    font-size: 20px;
+}
+
+/* Clear floats after the partss */
+.headline:after {
+  content: "";
+  display: table;
+  clear: both;
 }
